@@ -1,0 +1,44 @@
+# Chặn toàn bộ mặc định
+/*
+
+# Luôn giữ chính file .gitignore này
+!/.gitignore
+
+# ==================== 1. Teamobi2026 (chỉ lấy code) ====================
+!/Teamobi2026/
+/Teamobi2026/*
+!/Teamobi2026/SRC/
+/Teamobi2026/SRC/*
+!/Teamobi2026/SRC/src/
+!/Teamobi2026/SRC/lib/
+!/Teamobi2026/SRC/nbproject/
+!/Teamobi2026/SRC/build.xml
+!/Teamobi2026/SRC/manifest.mf
+
+# ==================== 2. AWN_Version (chỉ lấy code) ====================
+!/AWN_Version/
+/AWN_Version/*
+!/AWN_Version/AWN_Version/
+/AWN_Version/AWN_Version/*
+!/AWN_Version/AWN_Version/src/
+!/AWN_Version/AWN_Version/lib/
+!/AWN_Version/AWN_Version/nbproject/
+!/AWN_Version/AWN_Version/build.xml
+!/AWN_Version/AWN_Version/manifest.mf
+
+# ==================== Chặn rác biên dịch / ảnh / bí mật ở mọi cấp ====================
+**/nbproject/private/
+**/build/
+**/dist/
+**/out/
+*.class
+*.log
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.rar
+*.zip
+*.exe
+*.dll
+Config.properties
